@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sterling Harvest — Coming Soon</title>
+  <meta name="description" content="Sterling Harvest is coming soon.">
+  <style>
+    :root {
+      --ink: #1c2416;
+      --muted: #5c6754;
+      --gold: #c4a35a;
+      --cream: #f6f1e7;
+      --leaf: #2f4a32;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      min-height: 100%;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top, rgba(196, 163, 90, 0.22), transparent 42%),
+        linear-gradient(180deg, #fbf8f2 0%, var(--cream) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+
+    main {
+      width: min(100%, 640px);
+      text-align: center;
+    }
+
+    .mark {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 20px;
+      border: 1.5px solid var(--gold);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--leaf);
+      font-size: 22px;
+    }
+
+    .brand {
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--leaf);
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-weight: 400;
+      font-size: clamp(40px, 8vw, 72px);
+      line-height: 1.05;
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      color: var(--muted);
+      font-size: clamp(16px, 2.4vw, 18px);
+      line-height: 1.6;
+      max-width: 28rem;
+      margin: 0 auto;
+    }
+
+    .rule {
+      width: 48px;
+      height: 1px;
+      background: var(--gold);
+      margin: 28px auto 0;
+    }
+
+    footer {
+      margin-top: 28px;
+      font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true">S</div>
+    <p class="brand">Sterling Harvest</p>
+    <h1>Coming Soon</h1>
+    <p>Something worth waiting for is on the way. We are preparing a new experience and will be here shortly.</p>
+    <div class="rule" aria-hidden="true"></div>
+    <footer>Stay tuned</footer>
+  </main>
+</body>
+</html>
